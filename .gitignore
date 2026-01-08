@@ -1,0 +1,20 @@
+# Generated unpacked data
+pck_extracted*/
+
+# Game files and outputs
+*.pck
+*.pck.bak*
+*_ru.pck
+*.exe
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets
+token
